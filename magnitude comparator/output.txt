@@ -1,0 +1,10 @@
+2-BIT MAGNITUDE COMPARATOR SIMULATION OUTPUT
+
+Time=0  | A=00 (0) | B=00 (0) | A>B=0 | A=B=1 | A<B=0
+Time=10 | A=01 (1) | B=00 (0) | A>B=1 | A=B=0 | A<B=0
+Time=20 | A=00 (0) | B=01 (1) | A>B=0 | A=B=0 | A<B=1
+Time=30 | A=10 (2) | B=01 (1) | A>B=1 | A=B=0 | A<B=0
+Time=40 | A=01 (1) | B=10 (2) | A>B=0 | A=B=0 | A<B=1
+Time=50 | A=11 (3) | B=11 (3) | A>B=0 | A=B=1 | A<B=0
+Time=60 | A=11 (3) | B=01 (1) | A>B=1 | A=B=0 | A<B=0
+Time=70 | A=01 (1) | B=11 (3) | A>B=0 | A=B=0 | A<B=1
